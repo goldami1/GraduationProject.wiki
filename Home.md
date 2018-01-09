@@ -6,6 +6,9 @@ Important remarks collected during project implementation time frame
 The VM running MacOS provides a platform for ios app deployment.
 The deployment itself, coding and debugging happens through windows-visual-studio. For it's needed to define the MacOS VM as an agent (in visual studio)
 
+* To be able to install MacOS on VMware, there's a need of the following patching software:
+https://github.com/DrDonk/unlocker
+
 * There are two options of having an app project development using Xamarin.
 "Xamarin Native", "Xamarin Forms".
 In Xamarin Forms, GUI development based on XML code.
