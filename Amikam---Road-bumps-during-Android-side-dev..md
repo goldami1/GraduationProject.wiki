@@ -5,6 +5,7 @@ Deploy Phase
 
 Programming Phase
 =================
+* Server-side certificate for secured communication. (SSL) - There's an issue w/ Xamarin.Forms framework which prevent to work insecurely. (Although there was a try to override and atrophy the validation method (make the validating method to always return true) - there was no success w/ it)
 * TabbedPage template - framework fault
 * Plugins - Reflection fault
 
