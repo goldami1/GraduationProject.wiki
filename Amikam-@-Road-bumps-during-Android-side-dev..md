@@ -1,3 +1,6 @@
+**_Amikam @ Road bumps during Android side dev._**
+------------------------------------------------
+
 Deploy Phase
 ============
 * Images and resources should be placed in root dir and composed only from small letters and underlines. Furthermore, all resources should be marked as AndroidResource for being compiled into the APK file.
