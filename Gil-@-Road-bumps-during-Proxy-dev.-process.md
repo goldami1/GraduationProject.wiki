@@ -1,1 +1,2 @@
-@gil-ronen - Please maintain and keep up-to-date. FYI, for ref, similar document (mine) could be found in Wiki tab above.
+In the meantime, I'm using free provisioning to deploy the Xamarin.iOS application to the iOS device without being part of any Apple Developer Program.
+The Provisioning Profiles created in this way will expire after one week (untill 05/05/2018).
