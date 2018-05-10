@@ -11,5 +11,5 @@ For this reason it is essential for the API to have an official certificate to a
 
 Working Offline
 ===============
-* It is recommended to create a dummy proxy project which emulates the true proxy's functionality to allow development while the API is down.
+* It is recommended to create a dummy proxy project which emulates the true proxy's functionality to allow for development while the API is down.
 ---
