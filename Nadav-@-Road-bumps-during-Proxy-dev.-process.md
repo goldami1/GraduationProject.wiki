@@ -1,4 +1,4 @@
-**INNOVI API PROXY - NOTES**
+**Recommended Libraries**
 
 * We have found that the best libraries to use for API calls while developing using Xamarin are Json.net and HttpClient.
 Attempting to use different tools such as System.Json and HttpWebRequest/HttpWebResponse resulted in various exceptions / Compiler errors due to incompatibility issues with Xamarin
