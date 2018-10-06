@@ -12,3 +12,6 @@ After spending hours trying to resolve this myself, and looking for a solution i
 Moving / Deleting the Xamarin.iOS version of System.Reflection.Emit.dll from the directory on Mac: /Library/Frameworks/Xamarin.iOS.framework/Versions/Current/lib/mono/Xamarin.iOS/Facades
 
 After doing that, it has solved the build problem for me and enebled me to deploy and run the app on a device.
+
+# **A Problem to display video in the Xamarin.iOS project**
+Still does not work
