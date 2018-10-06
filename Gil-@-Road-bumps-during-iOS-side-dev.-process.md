@@ -7,7 +7,7 @@ I've got a problem after updating the Visual Studio 2017 to new version. The sol
 
 1>CSC : error CS1703: Multiple assemblies with equivalent identity have been imported: 'C:\Users\newuser.nuget\packages\system.reflection.emit\4.3.0\ref\netstandard1.1\System.Reflection.Emit.dll' and 'C:\Program Files (x86)\Microsoft Visual Studio\Preview\Enterprise\Common7\IDE\ReferenceAssemblies\Microsoft\Framework\Xamarin.iOS\v1.0\Facades\System.Reflection.Emit.dll'. Remove one of the duplicate references.
 
-After spending hours trying to resolve this myself I may have found a solution. Although it does feel wrong, it has got me past the issue.
+After spending hours trying to resolve this myself, and looking for a solution in the Internet, I may have found a solution. Although it does feel wrong, it has got me past the issue.
 
 Moving / Deleting the Xamarin.iOS version of System.Reflection.Emit.dll from the directory on Mac: /Library/Frameworks/Xamarin.iOS.framework/Versions/Current/lib/mono/Xamarin.iOS/Facades
 
