@@ -2,7 +2,7 @@
 In the meantime, I'm using free provisioning to deploy the Xamarin.iOS application to the iOS device without being part of any Apple Developer Program.
 The Provisioning Profiles created in this way will expire after one week (untill 05/05/2018).
 
-# **Xamarin.iOS project: CS1703: Multiple assemblies with equivalent identity have been imported**
+# **ERROR: Xamarin.iOS project: CS1703: Multiple assemblies with equivalent identity have been imported**
 I've got a problem after updating the Visual Studio 2017 to new version. The solution is being built by Visual Studio 2017. The Forms and Android projects build fine. However, the iOS fails to build, with the following error:
 
 1>CSC : error CS1703: Multiple assemblies with equivalent identity have been imported: 'C:\Users\newuser.nuget\packages\system.reflection.emit\4.3.0\ref\netstandard1.1\System.Reflection.Emit.dll' and 'C:\Program Files (x86)\Microsoft Visual Studio\Preview\Enterprise\Common7\IDE\ReferenceAssemblies\Microsoft\Framework\Xamarin.iOS\v1.0\Facades\System.Reflection.Emit.dll'. Remove one of the duplicate references.
