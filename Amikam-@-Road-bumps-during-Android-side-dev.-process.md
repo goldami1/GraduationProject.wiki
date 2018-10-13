@@ -7,7 +7,9 @@ Programming Phase
 =================
 * Server-side certificate for secured communication. (SSL) - There's an issue w/ Xamarin.Forms framework which prevent to work insecurely. (Although there was a try to override and atrophy the validation method (make the validating method to always return true) - there was no success w/ it)
 * TabbedPage template - framework fault
-* Plugins - Reflection fault
+* Plugins and features that use reflection cause impossible use of xamarin live player. However, the debugger can be used instead.
+* Although a rebuild is done - Xamarin.Forms sometimes use the old code for the rebuilding process. to fix this matter - remove obj and bin folders, and proceed once again with the rebuilding process.
+* Internal properties aren't bindable. however, public once are indeed bindable.
 
 UI Design Phase
 ===============
