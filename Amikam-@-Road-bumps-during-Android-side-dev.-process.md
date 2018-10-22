@@ -10,6 +10,7 @@ Programming Phase
 * Plugins and features that use reflection cause impossible use of xamarin live player. However, the debugger can be used instead.
 * Although a rebuild is done - Xamarin.Forms sometimes use the old code for the rebuilding process. to fix this matter - remove obj and bin folders, and proceed once again with the rebuilding process.
 * Internal properties aren't bindable. however, public once are indeed bindable.
+* Following upgrade of XF version to >= 2.5 - a listview custom renderer began partially working (continued to a change that been made in caching strategy of xamarin's listview code)
 
 UI Design Phase
 ===============
