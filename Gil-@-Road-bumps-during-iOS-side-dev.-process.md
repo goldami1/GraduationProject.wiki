@@ -15,3 +15,8 @@ After doing that, it has solved the build problem for me and enebled me to deplo
 
 # **A Problem to display video in the Xamarin.iOS project**
 Still does not work
+
+# Can't deploy iOS project to the iphone, after updating it to iOS 12.1
+get this error:
+/Users/gilronen/Documents/GitHub/GraduationProject/AgentVI/AgentVI.iOS/MTOUCH: Error MT0091: This version of Xamarin.iOS requires the iOS 12.1 SDK (shipped with Xcode 10.1). Either upgrade Xcode to get the required header files or set the managed linker behaviour to Link Framework SDKs Only (to try to avoid the new APIs). (MT0091) (AgentVI.iOS)
+solution: to update xcode on the MAC OS to 10.1 version
